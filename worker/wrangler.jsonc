@@ -1,0 +1,16 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "tenant-maintenance-api",
+  "main": "index.ts",
+  "compatibility_date": "2026-03-30",
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "tenant-maintenance-db",
+      "database_id": "3693f5f1-c11e-41af-a043-0fbd84cb3be0"
+    }
+  ],
+  "vars": {
+    "ALLOWED_ORIGIN": "https://tenant-maintenance-app.pages.dev"
+  }
+}

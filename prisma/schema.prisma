@@ -1,0 +1,29 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Ticket {
+  id                  String   @id @default(cuid())
+  ticketNumber        String   @unique
+  propertyAddress     String
+  tenantName          String
+  tenantEmail         String
+  tenantPhone         String
+  propertyUnit        String
+  subject             String
+  category            String
+  priority            String
+  description         String
+  accessInstructions  String?
+  permissionToEnter   Boolean
+  attachmentName      String?
+  attachmentUrl       String?
+  attachmentMimeType  String?
+  attachmentSizeBytes Int?
+  createdAt           DateTime @default(now())
+}
